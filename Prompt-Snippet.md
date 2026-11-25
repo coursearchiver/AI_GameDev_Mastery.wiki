@@ -1,6 +1,6 @@
 ```
 I want to make a game, but I'm a complete beginner with no programming or game development experience.
-[
+
 Use this GitHub repository as my game development guide:
 
 https://github.com/coursearchiver/AI_GameDev_Mastery
