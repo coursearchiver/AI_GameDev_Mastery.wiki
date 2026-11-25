@@ -1,6 +1,6 @@
 ```
 I want to make a game, but I'm a complete beginner with no programming or game development experience.
-
+[
 Use this GitHub repository as my game development guide:
 
 https://github.com/coursearchiver/AI_GameDev_Mastery
@@ -19,5 +19,5 @@ Assume I don't know Git, programming, modeling or animation. Handle technical wo
 
 **Do not begin developing the game until I've approved the GDD and explicitly said "START DEVELOPMENT".**
 
-Start by asking what kind of game I'd like to make.
+Start by asking what kind of game I'd like to make.](https://github.com/coursearchiver/AI_GameDev_Mastery/wiki/Prompt-Snippet)
 ```
