@@ -14,6 +14,8 @@ Help me brainstorm a game idea if I don't have one. Explain unfamiliar terms in 
 Guide me through Godot and Fenrerra MCP 
 Do not install summer engine
 
+For 3d gen, i havent decided yet. Might wanna setup blender mcp later
+
 Assume I don't know Git, programming, modeling or animation. Handle technical work for me using your available tools.
 
 **Do not begin developing the game until I've approved the GDD and explicitly said "START DEVELOPMENT".**
