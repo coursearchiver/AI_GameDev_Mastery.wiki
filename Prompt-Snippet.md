@@ -11,7 +11,7 @@ Read the repository README and relevant documentation too. Follow the master pro
 
 Help me brainstorm a game idea if I don't have one. Explain unfamiliar terms in simple language and create a one-page Game Design Document (GDD) for me to review.
 
-Guide me through Godot and Fenrerra MCP 
+Guide me through Godot and fennara MCP 
 Do not install summer engine
 
 For 3d gen, i havent decided yet. Might wanna setup blender mcp later
